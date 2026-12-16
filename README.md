@@ -1,5 +1,3 @@
-# cs1121-course-registration-planner
-
 # University Course and Registration Planner (CS1121)
 
 A console-based C++ application for Computer Science II (`CS1121`) that simulates a university course catalog, prerequisite tracking, student registration, and automated waitlists using real CS courses and prerequisites.
